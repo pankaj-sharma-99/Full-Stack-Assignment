@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Students</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student List</h1>
+
+        <% students.forEach(function(student) { %>
+            <div class="student">
+                <h3><%= student.name %></h3>
+                <p>Course: <%= student.course %></p>
+            </div>
+        <% }); %>
+
+        <a href="/add-student">Add New Student</a>
+        <br><br>
+        <a href="/">Home</a>
+    </div>
+</body>
+</html>

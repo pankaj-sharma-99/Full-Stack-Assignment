@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nishi Rawat | Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+
+<body>
+
+    <header id="home">
+        <nav class="navbar">
+            <a href="#home" class="logo">&lt; Nishi /&gt;</a>
+
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+
+                <button class="menu-btn" id="menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <button class="theme-btn" id="theme-toggle">
+                    🌙
+                </button>
+
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!--hero section-->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <h3>Hello, I'm</h3>
+
+                <h1>Nishi Rawat</h1>
+
+                <h2 id="typing-text">Aspiring Software Engineer</h2>
+
+                <p>
+                    MCA student passionate about Web Development,
+                    Java, DSA, and building real-world applications.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn">View Projects</a>
+
+                    <a href="assets/resume/Nishi_Rawat_Resume.pdf" class="btn" target="_blank">
+
+                        <i class="fa-solid fa-file-arrow-down"></i>
+                        Download Resume
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img src="assets/images/profile.png" alt="Nishi Rawat">
+
+            </div>
+
+        </section>
+        <!--about section-->
+        <section id="about" class="about">
+
+            <h2 class="section-title">About Me</h2>
+
+            <p class="about-intro">
+                Hi! I'm <span>Nishi Rawat</span>, an MCA student at GLA University with a passion for Java, Web
+                Development, and Problem Solving. I enjoy building real-world applications and continuously learning new
+                technologies.
+            </p>
+
+            <div class="about-cards">
+
+                <div class="about-card">
+                    <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                    <p>MCA</p>
+                    <small>GLA University</small>
+                </div>
+
+                <div class="about-card">
+                    <h3><i class="fa-solid fa-location-dot"></i> Location</h3>
+                    <p>Agra</p>
+                    <small>Uttar Pradesh, India</small>
+                </div>
+
+                <div class="about-card">
+                    <h3><i class="fa-solid fa-bullseye"></i> Goal</h3>
+                    <p>Software Engineer</p>
+                    <small>Building scalable applications</small>
+                </div>
+
+                <div class="about-card">
+                    <h3><i class="fa-solid fa-lightbulb"></i> Interests</h3>
+                    <p>Java • Web Dev</p>
+                    <small>DSA • Cloud Computing</small>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!--skills section-->
+
+        <section id="skills" class="skills">
+
+            <h2 class="section-title">Skills</h2>
+
+            <div class="skills-grid">
+
+                <!-- Java -->
+                <div class="skill-card">
+                    <i class="fa-brands fa-java"></i>
+
+                    <h3>Java</h3>
+
+                    <div class="skill-tags">
+                        <span>Core Java</span>
+                        <span>OOP</span>
+                        <span>Collections</span>
+                    </div>
+                </div>
+
+                <!-- HTML -->
+                <div class="skill-card">
+                    <i class="fa-brands fa-html5"></i>
+
+                    <h3>HTML</h3>
+
+                    <div class="skill-tags">
+                        <span>Semantic HTML</span>
+                        <span>Forms</span>
+                        <span>Accessibility</span>
+                    </div>
+                </div>
+
+                <!-- CSS -->
+                <div class="skill-card">
+                    <i class="fa-brands fa-css3-alt"></i>
+
+                    <h3>CSS</h3>
+
+                    <div class="skill-tags">
+                        <span>Flexbox</span>
+                        <span>Grid</span>
+                        <span>Responsive</span>
+                    </div>
+                </div>
+
+                <!-- JavaScript -->
+                <div class="skill-card">
+                    <i class="fa-brands fa-js"></i>
+
+                    <h3>JavaScript</h3>
+
+                    <div class="skill-tags">
+                        <span>DOM</span>
+                        <span>ES6</span>
+                        <span>Events</span>
+                    </div>
+                </div>
+
+                <!-- SQL -->
+                <div class="skill-card">
+                    <i class="fa-solid fa-database"></i>
+
+                    <h3>SQL</h3>
+
+                    <div class="skill-tags">
+                        <span>Queries</span>
+                        <span>Joins</span>
+                        <span>Functions</span>
+                    </div>
+                </div>
+
+                <!-- Git & GitHub -->
+                <div class="skill-card">
+                    <i class="fa-brands fa-git-alt"></i>
+
+                    <h3>Git & GitHub</h3>
+
+                    <div class="skill-tags">
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>Version Control</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!--project section-->
+
+        <section id="projects" class="projects">
+
+            <h2 class="section-title">Projects</h2>
+
+            <div class="project-card">
+
+                <div class="project-image placeholder">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <p>Project Screenshot</p>
+                </div>
+                <div class="project-content">
+
+                    <h3>Home Service Booking Website</h3>
+
+                    <p>
+                        A full-stack web application that connects users with trusted nearby
+                        service providers for various home services. The platform offers a
+                        responsive interface, secure user management, and an easy booking
+                        experience for both customers and service providers.
+                    </p>
+
+                    <div class="project-features">
+                        <span>User Login</span>
+                        <span>Service Booking</span>
+                        <span>Nearby Providers</span>
+                        <span>Responsive UI</span>
+                        <span>Provider Dashboard</span>
+                    </div>
+
+                    <div class="tech-stack">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Node.js</span>
+                        <span>Express.js</span>
+                        <span>MySQL</span>
+                    </div>
+
+                    <div class="project-buttons">
+                        <a href="#" class="btn github-btn">
+                            <i class="fa-brands fa-github"></i> GitHub
+                        </a>
+
+                        <a href="#" class="btn live-btn">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+        <!-- certification section-->
+        <section id="certifications" class="certifications">
+
+            <h2 class="section-title">Badges & Certifications</h2>
+
+            <div class="certifications-grid">
+
+                <!-- Badge 1 -->
+                <div class="certificate-card">
+
+                    <div class="badge-icon">
+                        <i class="fa-brands fa-microsoft"></i>
+                    </div>
+
+                    <h3>Design and Implement RAG with SQL</h3>
+
+                    <p class="issuer">Microsoft Learn Badge</p>
+
+                    <div class="certificate-tags">
+                        <span>RAG</span>
+                        <span>SQL</span>
+                        <span>AI</span>
+                    </div>
+
+                    <a href="https://learn.microsoft.com/api/achievements/share/en-us/NishiRawat-1331/4C8LGT5K?sharingId=F7A231A60AA62D95"
+                        class="certificate-btn">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        View Badge
+                    </a>
+
+                </div>
+
+                <!-- Badge 2 -->
+                <div class="certificate-card">
+
+                    <div class="badge-icon">
+                        <i class="fa-brands fa-microsoft"></i>
+                    </div>
+
+                    <h3>Write Advanced T-SQL Code</h3>
+
+                    <p class="issuer">Microsoft Learn Badge</p>
+
+                    <div class="certificate-tags">
+                        <span>T-SQL</span>
+                        <span>SQL</span>
+                        <span>Database</span>
+                    </div>
+
+                    <a href="https://learn.microsoft.com/api/achievements/share/en-us/NishiRawat-1331/QLCGLA9E?sharingId=F7A231A60AA62D95"
+                        class="certificate-btn">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        View Badge
+                    </a>
+
+                </div>
+
+                <!-- Badge 3 -->
+                <div class="certificate-card">
+
+                    <div class="badge-icon">
+                        <i class="fa-brands fa-microsoft"></i>
+                    </div>
+
+                    <h3>Design and Implement Database Objects with SQL</h3>
+
+                    <p class="issuer">Microsoft Learn Badge</p>
+
+                    <div class="certificate-tags">
+                        <span>SQL</span>
+                        <span>Database</span>
+                        <span>Schema</span>
+                    </div>
+
+                    <a href="https://learn.microsoft.com/api/achievements/share/en-us/NishiRawat-1331/9A27NYNU?sharingId=F7A231A60AA62D95"
+                        class="certificate-btn">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        View Badge
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+
+            <h2 class="section-title">Contact Me</h2>
+
+            <div class="contact-container">
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+
+                    <h3>Let's Connect</h3>
+
+                    <p>
+                        I'm always open to discussing internships, software engineering
+                        opportunities, and exciting projects. Feel free to reach out!
+                    </p>
+
+                    <div class="contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <a href="mailto:nishirawat2602@gmail.com">
+                            nishirawat2602@gmail.com
+                        </a>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fa-brands fa-linkedin"></i>
+                        <a href="https://linkedin.com/in/nishi-rawat-75988b326" target="_blank">
+                            LinkedIn Profile
+                        </a>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fa-brands fa-github"></i>
+                        <a href="https://github.com/Nishi-Rawat" target="_blank">
+                            GitHub Profile
+                        </a>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Agra, Uttar Pradesh, India</span>
+                    </div>
+
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form">
+
+                    <form id="contact-form">
+
+                        <input type="text" name="name" placeholder="Your Name" required>
+
+                        <input type="email" name="email" placeholder="Your Email" required>
+
+                        <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+
+                        <button type="submit" class="btn">
+                            Send Message
+                        </button>
+
+                        <p id="form-status"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+    </main>
+    <!--footer-->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <h3>&lt; Nishi /&gt;</h3>
+
+            <p>
+                Aspiring Software Engineer | Java Developer | Problem Solver
+            </p>
+
+            <div class="footer-socials">
+
+                <a href="https://github.com/Nishi-Rawat" target="_blank">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="https://linkedin.com/in/nishi-rawat-75988b326" target="_blank">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+
+                <a href="mailto:nishirawat2602@gmail.com">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+
+            </div>
+
+            <p class="copyright">
+                © 2026 Nishi Rawat. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+    <button id="scroll-top" class="scroll-top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+
+
+</body>
+
+</html>

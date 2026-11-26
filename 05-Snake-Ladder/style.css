@@ -1,0 +1,100 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f0f4f8;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.game-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(10, 55px);
+    grid-template-rows: repeat(10, 55px);
+    border: 3px solid #333;
+}
+
+.cell {
+    border: 1px solid #aaa;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    background-color: #fff;
+}
+
+.cell:nth-child(even) {
+    background-color: #d9f5df;
+}
+
+.cell span {
+    font-size: 19px;
+}
+
+.snake {
+    background-color: #ffcccc !important;
+}
+
+.ladder {
+    background-color: #fff0b3 !important;
+}
+
+.controls {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #ccc;
+    min-width: 220px;
+}
+
+.controls h2 {
+    margin-bottom: 15px;
+}
+
+#dice {
+    font-size: 55px;
+    margin: 15px;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 7px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.reset {
+    background: #dc2626;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.controls p {
+    margin: 12px;
+}
